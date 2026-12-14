@@ -5,7 +5,26 @@
     "code": "403",
     "meaning": "Forbidden — server understood request but refuses authorization",
     "safe_check": "Verify session cookies, CDN WAF rules, or directory permissions before changing app config.",
-    "guide": "https://trendbriefly.com/software/what-is-an-error-code/"
+    "guide": "https://trendbriefly.com/software/what-is-an-error-code/",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/403"
+  },
+  {
+    "id": "http-404",
+    "category": "error_code",
+    "code": "404",
+    "meaning": "Not Found — the server cannot find the requested resource",
+    "safe_check": "Open the site's home page and navigate to the item again; an old bookmark may point to a removed page.",
+    "guide": "https://trendbriefly.com/software/what-is-an-error-code/",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404"
+  },
+  {
+    "id": "http-500",
+    "category": "error_code",
+    "code": "500",
+    "meaning": "Internal Server Error — the server hit an unexpected problem",
+    "safe_check": "Check the service's status and avoid resubmitting an action that may already have completed.",
+    "guide": "https://trendbriefly.com/software/what-is-an-error-code/",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/500"
   },
   {
     "id": "http-503",
@@ -13,7 +32,8 @@
     "code": "503",
     "meaning": "Service Unavailable — upstream overload or scheduled maintenance",
     "safe_check": "Check status pages and retry with exponential backoff.",
-    "guide": "https://trendbriefly.com/software/what-is-an-error-code/"
+    "guide": "https://trendbriefly.com/software/what-is-an-error-code/",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/503"
   },
   {
     "id": "win-0x80070005",
@@ -21,14 +41,19 @@
     "code": "0x80070005",
     "meaning": "Windows ACCESS_DENIED during update or installer execution",
     "safe_check": "Run as administrator and verify folder ACLs before reinstalling.",
-    "guide": "https://trendbriefly.com/software/what-is-an-error-code/"
+    "guide": "https://trendbriefly.com/software/what-is-an-error-code/",
+    "source": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/installing-updates-features-roles/troubleshoot-windows-update-error-0x80070005"
   },
   {
     "id": "nvidia-rtx-spark",
     "category": "local_ai_hardware",
     "name": "NVIDIA RTX Spark vs DGX Spark",
-    "specs": "128 GB unified memory, 6,144 Blackwell cores, 1 PFLOP FP4; Windows 11 on Arm (N1X) vs Ubuntu DGX OS (GB10)",
-    "guide": "https://trendbriefly.com/ai/nvidia-rtx-spark-vs-dgx-spark/"
+    "specs": "RTX Spark (N1X, Windows 11 on Arm): up to 128 GB unified memory, up to 6,144 Blackwell RTX cores, up to 1 PFLOP FP4 (top configuration; varies by device). DGX Spark (GB10, Ubuntu-based DGX OS): 128 GB LPDDR5X, 6,144 CUDA cores, 1 PFLOP FP4 (theoretical, with sparsity). Vendor specifications, not a side-by-side test.",
+    "guide": "https://trendbriefly.com/ai/nvidia-rtx-spark-vs-dgx-spark/",
+    "source": [
+      "https://www.nvidia.com/en-us/products/rtx-spark/",
+      "https://docs.nvidia.com/dgx/dgx-spark/hardware.html"
+    ]
   },
   {
     "id": "nvidia-rtx-spark-apple",
