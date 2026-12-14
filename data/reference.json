@@ -1,0 +1,40 @@
+[
+  {
+    "id": "http-403",
+    "category": "error_code",
+    "code": "403",
+    "meaning": "Forbidden — server understood request but refuses authorization",
+    "safe_check": "Verify session cookies, CDN WAF rules, or directory permissions before changing app config.",
+    "guide": "https://trendbriefly.com/software/what-is-an-error-code/"
+  },
+  {
+    "id": "http-503",
+    "category": "error_code",
+    "code": "503",
+    "meaning": "Service Unavailable — upstream overload or scheduled maintenance",
+    "safe_check": "Check status pages and retry with exponential backoff.",
+    "guide": "https://trendbriefly.com/software/what-is-an-error-code/"
+  },
+  {
+    "id": "win-0x80070005",
+    "category": "error_code",
+    "code": "0x80070005",
+    "meaning": "Windows ACCESS_DENIED during update or installer execution",
+    "safe_check": "Run as administrator and verify folder ACLs before reinstalling.",
+    "guide": "https://trendbriefly.com/software/what-is-an-error-code/"
+  },
+  {
+    "id": "nvidia-rtx-spark",
+    "category": "local_ai_hardware",
+    "name": "NVIDIA RTX Spark vs DGX Spark",
+    "specs": "128 GB unified memory, 6,144 Blackwell cores, 1 PFLOP FP4; Windows 11 on Arm (N1X) vs Ubuntu DGX OS (GB10)",
+    "guide": "https://trendbriefly.com/ai/nvidia-rtx-spark-vs-dgx-spark/"
+  },
+  {
+    "id": "nvidia-rtx-spark-apple",
+    "category": "local_ai_hardware",
+    "name": "NVIDIA RTX Spark vs Apple Silicon",
+    "specs": "Local AI unified-memory comparison for quantized LLM inference and workstation workflows",
+    "guide": "https://trendbriefly.com/ai/nvidia-rtx-spark-vs-apple-silicon/"
+  }
+]
